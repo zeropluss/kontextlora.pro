@@ -33,12 +33,12 @@ export default function Footer() {
 
   const SupportLinks = [
     {
-      title: t('tap4'),
-      href: 'https://www.tap4.ai',
+      title: t('AI PRODUCT HUNT'),
+      href: 'https://www.producthun.ai',
     },
     {
-      title: t('tattoo'),
-      href: 'https://tattooai.design',
+      title: t('MRR.report'),
+      href: 'https://www.MRR.report',
     },
   ];
 
