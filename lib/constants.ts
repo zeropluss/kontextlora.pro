@@ -197,7 +197,7 @@ export const STARTUP_LIST = [
     Tag: 'AI Business Plan',
   },
   {
-    DA: 48
+    DA: 48,
     Website: 'vast.ai',
     URL: 'http://vast.ai/',
     Price: 'On-demand Pricing',
