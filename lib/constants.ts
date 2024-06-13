@@ -121,7 +121,7 @@ export const STARTUP_LIST = [
   },
   {
     DA: 72,
-    Website: "llamaindex.ai",
+    Website: 'llamaindex.ai',
     URL: 'https://llamaindex.ai/',
     Price: 'Open Source',
     Tag: 'LLM',
