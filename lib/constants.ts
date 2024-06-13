@@ -79,8 +79,8 @@ export const STARTUP_LIST = [
   },
   {
     DA: 57,
-    Website: 'usegalileo.ai,
-    URL: 'https://www.eu-startups.com/',
+    Website: 'usegalileo.ai',
+    URL: 'https://www.usegalileo.ai/',
     Price: '$19 / month',
     Tag: 'Design',
   },
@@ -137,7 +137,7 @@ export const STARTUP_LIST = [
     DA: 19,
     Website: 'fine-tuner.ai/synthflow.ai',
     URL: 'https://fine-tuner.ai/',
-    Price: 'Starter $29/mo*',
+    Price: 'Starter $29/mo',
     Tag: 'AI Voice Assistant',
   },
   {
