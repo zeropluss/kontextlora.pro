@@ -14,7 +14,7 @@ export async function generateMetadata({
 }): Promise<Metadata> {
   const t = await getTranslations({
     locale,
-    namespace: 'Metadata.ai',
+    namespace: 'producthunt.ai',
   });
   const res = await getWebNavigationDetail(websiteName);
 
