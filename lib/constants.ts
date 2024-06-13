@@ -30,7 +30,7 @@ export const STARTUP_LIST = [
   },
   {
     DA: 1,
-    Website: 'memenome.ai,
+    Website: 'memenome.ai',
     URL: 'https://www.memenome.ai/',
     Price: 'Unknown, discord',
     Tag: 'Social Media',
